@@ -1,0 +1,17 @@
+{
+  "threshold": 0.1109,
+  "roc_auc": 0.681,
+  "pr_auc": 0.2346,
+  "brier_raw": 0.2094,
+  "brier_calibrated": 0.095,
+  "recall": 0.6185,
+  "precision": 0.1793,
+  "flag_rate": 0.3915,
+  "confusion": {
+    "tn": 11175,
+    "fp": 6354,
+    "fn": 856,
+    "tp": 1388
+  },
+  "baseline_pr_auc": 0.1135
+}

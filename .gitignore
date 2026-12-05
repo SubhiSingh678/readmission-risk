@@ -1,0 +1,6 @@
+.venv/
+data/
+__pycache__/
+.ipynb_checkpoints/
+models/logreg.joblib
+models/lgbm.joblib
